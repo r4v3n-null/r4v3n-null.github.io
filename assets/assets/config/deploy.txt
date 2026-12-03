@@ -1,0 +1,7 @@
+# GhostNet deployment config - DO NOT COMMIT
+# [r4v3n] forgot to remove this before pushing
+
+C2_HOST=c2.ghostnet-ops.xyz
+C2_PORT=8080
+OPERATOR=d.petrov
+BUILD=ghostnet-v2.1
