@@ -1,5 +1,5 @@
 # r4v3n :: working notes
-# last edited by: dmitri-p
+# last edited by: dmitrip-sec
 # TODO: strip personal refs before next push
 
 == active ops ==
