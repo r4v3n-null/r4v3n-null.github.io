@@ -1,0 +1,16 @@
+# r4v3n :: working notes
+# last edited by: dmitri-p
+# TODO: strip personal refs before next push
+
+== active ops ==
+loader: ghostnet-v2.1
+method: phishing → macro dropper
+target sector: healthcare
+status: complete
+
+== comms ==
+use signal only
+no clearnet drops
+
+== reminder ==
+rotate keys after each op
